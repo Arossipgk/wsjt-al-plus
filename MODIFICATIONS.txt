@@ -1,0 +1,20 @@
+WSJT-X AL PLUS by WO2T
+Release Candidate 3 (RC3)
+December 18, 2026
+
+Independent modified distribution of WSJT-X 3.0.0.
+Not an official WSJT-X release.
+
+WSJT-X modifications:
+- WO2T interface and operating enhancements.
+- Priority caller selection.
+- Worked All States (WAS) prioritization.
+- External ADIF log integration.
+- Simulation and diagnostic tools.
+- Windows build compatibility fixes.
+
+Hamlib 4.7 modifications:
+- Added missing assert.h header.
+- Corrected Readline function declarations.
+
+Original copyright and license notices are retained.
